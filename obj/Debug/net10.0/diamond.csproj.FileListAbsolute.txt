@@ -1,0 +1,14 @@
+C:\Users\Athila\Desktop\.net\diamond\bin\Debug\net10.0\diamond.exe
+C:\Users\Athila\Desktop\.net\diamond\bin\Debug\net10.0\diamond.deps.json
+C:\Users\Athila\Desktop\.net\diamond\bin\Debug\net10.0\diamond.runtimeconfig.json
+C:\Users\Athila\Desktop\.net\diamond\bin\Debug\net10.0\diamond.dll
+C:\Users\Athila\Desktop\.net\diamond\bin\Debug\net10.0\diamond.pdb
+C:\Users\Athila\Desktop\.net\diamond\obj\Debug\net10.0\diamond.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Athila\Desktop\.net\diamond\obj\Debug\net10.0\diamond.AssemblyInfoInputs.cache
+C:\Users\Athila\Desktop\.net\diamond\obj\Debug\net10.0\diamond.AssemblyInfo.cs
+C:\Users\Athila\Desktop\.net\diamond\obj\Debug\net10.0\diamond.csproj.CoreCompileInputs.cache
+C:\Users\Athila\Desktop\.net\diamond\obj\Debug\net10.0\diamond.dll
+C:\Users\Athila\Desktop\.net\diamond\obj\Debug\net10.0\refint\diamond.dll
+C:\Users\Athila\Desktop\.net\diamond\obj\Debug\net10.0\diamond.pdb
+C:\Users\Athila\Desktop\.net\diamond\obj\Debug\net10.0\diamond.genruntimeconfig.cache
+C:\Users\Athila\Desktop\.net\diamond\obj\Debug\net10.0\ref\diamond.dll
